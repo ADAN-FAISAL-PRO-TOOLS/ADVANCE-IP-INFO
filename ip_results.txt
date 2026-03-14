@@ -1,0 +1,13 @@
+===============================
+ADAN FAISAL PRO IP TRACK RESULT
+===============================
+Target IP  : 39.32.159.215
+Country    : Pakistan
+Region     : Khyber Pakhtunkhwa
+City       : Saidu Sharif
+ISP        : Pakistan Telecommuication company limited
+Latitude   : 34.7493
+Longitude  : 72.3529
+Map        : https://www.google.com/maps?q=34.7493,72.3529
+Scan Time  : 0.49 seconds
+
